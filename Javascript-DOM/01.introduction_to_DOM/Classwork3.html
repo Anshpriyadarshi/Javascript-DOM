@@ -3,29 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Tic Tac Toe</title>
+
     <script src="script3.js" defer></script>
+
     <style>
         .btn {
-            height: 100px;
+            height: 60px;
             width: 100px;
         }
     </style>
 </head>
 <body>
 
+    <h1>Tic Tac Toe</h1>
+
+    <button id="startX">Start with X</button>
+    <button id="start0">Start with 0</button>
+
+    <h2 id="turn">X turn</h2>
+
     <div id="board" style="display: grid; grid-template-columns: repeat(3, 100px); gap: 2px;">
-        <button class="btn" style="height: 60px;"></button>
-        <button class="btn" style="height: 60px;"></button>
-        <button class="btn" style="height: 60px;"></button>
-        <button class="btn" style="height: 60px;"></button>
-        <button class="btn" style="height: 60px;"></button>
-        <button class="btn" style="height: 60px;"></button>
-        <button class="btn" style="height: 60px;"></button>
-        <button class="btn" style="height: 60px;"></button>
-        <button class="btn" style="height: 60px;"></button>
+
+        <button class="btn"></button>
+        <button class="btn"></button>
+        <button class="btn"></button>
+        <button class="btn"></button>
+        <button class="btn"></button>
+        <button class="btn"></button>
+        <button class="btn"></button>
+        <button class="btn"></button>
+        <button class="btn"></button>
+
     </div>
 
     <h2 id="winner"></h2>
+
 </body>
 </html>
