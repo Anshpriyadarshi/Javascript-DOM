@@ -3,28 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Tic Tac Toe</title>
 
+    <link rel="stylesheet" href="style3.css">
     <script src="script3.js" defer></script>
-
-    <style>
-        .btn {
-            height: 60px;
-            width: 100px;
-        }
-    </style>
 </head>
 <body>
 
     <h1>Tic Tac Toe</h1>
 
-    <button id="startX">Start with X</button>
-    <button id="start0">Start with 0</button>
+    <div>
+        <button id="startX">Start with X</button>
+        <button id="start0">Start with 0</button>
+    </div>
 
     <h2 id="turn">X turn</h2>
 
-    <div id="board" style="display: grid; grid-template-columns: repeat(3, 100px); gap: 2px;">
-
+    <div id="board">
         <button class="btn"></button>
         <button class="btn"></button>
         <button class="btn"></button>
@@ -34,7 +30,6 @@
         <button class="btn"></button>
         <button class="btn"></button>
         <button class="btn"></button>
-
     </div>
 
     <h2 id="winner"></h2>

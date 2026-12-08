@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #09090f, #17172e);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Main heading */
+
+h1 {
+    font-size: 42px;
+    letter-spacing: 4px;
+    color: #00d9ff;
+    text-shadow: 0 0 20px #00d9ff;
+    margin-bottom: 10px;
+}
+
+/* Starting player buttons */
+
+#startX,
+#start0 {
+    padding: 12px 25px;
+    border: 1px solid #00d9ff;
+    border-radius: 8px;
+    background: #18182e;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#startX:hover,
+#start0:hover {
+    background: #00d9ff;
+    color: black;
+    box-shadow: 0 0 20px #00d9ff;
+    transform: translateY(-3px);
+}
+
+#startX:disabled,
+#start0:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Game board */
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    gap: 10px;
+    padding: 15px;
+    background: #111122;
+    border: 1px solid #33334d;
+    border-radius: 15px;
+    box-shadow: 0 0 30px #00000080;
+    animation: appear 0.8s ease;
+}
+
+/* Game boxes */
+
+.btn {
+    height: 100px;
+    width: 100px;
+    background: #22223b;
+    border: 2px solid #39395c;
+    border-radius: 10px;
+    color: #00d9ff;
+    font-size: 45px;
+    font-weight: bold;
+    cursor: pointer;
+    text-shadow: 0 0 15px #00d9ff;
+    transition: 0.25s;
+}
+
+.btn:hover:empty {
+    background: #303050;
+    border-color: #00d9ff;
+    box-shadow: 0 0 15px #00d9ff60;
+    transform: scale(1.04);
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+.btn:not(:empty) {
+    cursor: default;
+    animation: pop 0.3s ease;
+}
+
+/* Player turn */
+
+#turn {
+    color: #c084fc;
+    font-size: 22px;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px #a855f7;
+}
+
+/* Winner message */
+
+#winner {
+    color: #00ff9d;
+    font-size: 28px;
+    text-align: center;
+    text-shadow: 0 0 15px #00ff9d;
+}
+
+#winner:not(:empty) {
+    animation: appear 0.5s ease;
+}
+
+/* Animations */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pop {
+    0% {
+        transform: scale(0.85);
+    }
+
+    60% {
+        transform: scale(1.08);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 400px) {
+    h1 {
+        font-size: 30px;
+    }
+
+    #board {
+        grid-template-columns: repeat(3, 80px);
+    }
+
+    .btn {
+        width: 80px;
+        height: 80px;
+        font-size: 35px;
+    }
+
+    #winner {
+        font-size: 22px;
+    }
+}
