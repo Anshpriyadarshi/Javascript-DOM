@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Character Count</title>
+    <script>
+        function updateCount() {
+            const input = document.getElementById("textInput");
+            const countDisplay = document.getElementById("charCount");
+            const charCount = input.value.length;
+
+            // Update character count display
+            countDisplay.innerHTML = `Characters typed: ${charCount}`;
+
+            // Change color if length exceeds 40
+            if (charCount > 40) {
+                countDisplay.style.color = "red";
+            } else {
+                countDisplay.style.color = "black";
+            }
+        }
+    </script>
+</head>
+<body>
+
+    <input type="text" id="textInput" oninput="updateCount()" placeholder="Type something...">
+    <p id="charCount">Characters typed: 0</p>
+
+</body>
+</html>

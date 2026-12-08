@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change Box Text and Color on Click</title>
+    <script>
+        let colorIndex = 0;
+        const colors = ["lightblue", "lightgreen", "lightcoral", "lightgoldenrodyellow", "lightpink"];
+
+        function changeBox() {
+            const box = document.getElementById("myBox");
+            const text = document.getElementById("boxText");
+
+            // Change the text
+            text.innerHTML = "Text changed!";
+
+            // Change the background color
+            colorIndex = (colorIndex + 1) % colors.length; // Cycle through colors
+            box.style.backgroundColor = colors[colorIndex];
+        }
+    </script>
+    <style>
+        #myBox {
+            width: 300px;
+            height: 150px;
+            border: 1px solid #000;
+            padding: 20px;
+            text-align: center;
+            margin: 20px auto;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="myBox">
+        <p id="boxText">This is a box.</p>
+    </div>
+    <button onclick="changeBox()">Change Text and Color</button>
+
+</body>
+</html>

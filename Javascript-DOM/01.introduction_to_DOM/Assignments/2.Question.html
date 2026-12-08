@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change Heading Style on Click</title>
+    <script>
+        function changeStyle() {
+            const heading = document.getElementById("myHeading");
+            heading.style.color = "white";          // Change text color
+            heading.style.fontSize = "36px";        // Change font size
+            heading.style.backgroundColor = "blue"; // Change background color
+        }
+    </script>
+</head>
+<body>
+
+    <h1 id="myHeading">This is a Heading</h1>
+    <button onclick="changeStyle()">Change Style</button>
+
+</body>
+</html>
