@@ -7,4 +7,4 @@ form.addEventListener("submit", function (event) {
 
     message.innerHTML = "Thank you!";
     nameInput.value = "";
-});
+}); 
