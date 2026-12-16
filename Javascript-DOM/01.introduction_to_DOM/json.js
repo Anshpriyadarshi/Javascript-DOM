@@ -352,22 +352,23 @@ const student = [
 ];
 
 
-function displaycard(){
-    for(let i=0; i<student.length; i++){
-        let container =document.createElement("div")
+function displaycard() {
+    for (let i = 0; i < student.length; i++) {
+        let container = document.createElement("div");
+        let btn = document.createElement("button");
+
+        btn.innerHTML = "Change Name";
+        container.classList.add("container");
 
         container.innerHTML = `
-        <img src =${student[i].image}>
-            <h3>name:${student[i].name}</h3>
-            <p>age:${student[i].age}</p>
-        
-        
-        `
-        console.log(student[i])
+            <img src="${student[i].image}">
+            <h3>Name: ${student[i].name}</h3>
+            <p>Age: ${student[i].age}</p>
+        `;
 
-        cont.append(container)
-
-
+        container.append(btn);
+        cont.append(container);
     }
 }
-displaycard()
+
+displaycard();
