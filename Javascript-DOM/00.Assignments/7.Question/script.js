@@ -5,6 +5,12 @@ let increase = document.getElementById("increase");
 let decrease = document.getElementById("decrease");
 let reset = document.getElementById("reset");
 
+if (localStorage.getItem("count")) {
+    count = parseInt(localStorage.getItem("count"));
+}
+
+updateCount();
+
 increase.addEventListener("click", function () {
     count++;
     updateCount();
@@ -22,6 +28,7 @@ reset.addEventListener("click", function () {
 
 function updateCount() {
     number.innerHTML = count;
+    localStorage.setItem("count", count);
 
     if (count > 0) {
         number.style.color = "green";
